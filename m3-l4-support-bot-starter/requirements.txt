@@ -1,0 +1,8 @@
+python-dotenv
+openai
+langchain
+langfuse
+pandas
+numpy
+
+

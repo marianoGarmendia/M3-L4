@@ -1,0 +1,13 @@
+id,query,expected_agent,expected_answer_pattern
+q1,I need a copy of last month's invoice.,billing,invoice
+q2,Can you explain why I was charged twice this month?,billing,charged twice
+q3,The app crashes every time I open the reports page.,technical,crash
+q4,After the latest update, the login button does not work.,technical,update
+q5,Where can I find my account settings?,general,account settings
+q6,How can I change the language of the app?,general,language
+q7,No puedo ver mis facturas del último año.,billing,facturas
+q8,La aplicación muestra un error 500 cuando intento pagar.,technical,error 500
+q9,What payment methods do you support?,billing,payment methods
+q10,What is your refund policy for damaged products?,billing,refund policy
+
+
